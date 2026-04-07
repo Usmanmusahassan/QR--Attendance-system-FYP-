@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F6F8">
+
+  <!-- Top Header Image -->
+  <ImageView
+      android:layout_marginTop="60dp"
+      android:layout_width="match_parent"
+      android:layout_height="200dp"
+      android:scaleType="centerCrop"
+      android:src="@drawable/dashboard"
+      android:contentDescription="Dashboard Banner" />
+
+  <!-- Title -->
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center"
+      android:text="Admin Dashboard"
+      android:textSize="24sp"
+      android:textStyle="bold"
+      android:textColor="#333333"
+      android:layout_margin="16dp" />
+
+  <!-- Cards Grid -->
+  <GridLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:columnCount="2"
+      android:padding="16dp"
+      android:alignmentMode="alignMargins"
+      android:useDefaultMargins="true">
+
+    <!-- Register Student -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="0dp"
+        android:layout_height="160dp"
+        android:layout_columnWeight="1"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp">
+
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:orientation="vertical"
+          android:gravity="center"
+          android:padding="12dp">
+
+        <ImageView
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:src="@drawable/register"
+             />
+
+        <Button
+            android:id="@+id/btnRegisterStudent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Register Student"
+            android:textAllCaps="false"
+            android:background="@android:color/transparent"
+            android:textColor="@color/darkGray"
+            android:textColorHint="@color/darkGray"
+            android:textSize="17dp"/>
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Generate QR -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="0dp"
+        android:layout_height="160dp"
+        android:layout_columnWeight="1"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp">
+
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:orientation="vertical"
+          android:gravity="center"
+          android:padding="12dp">
+
+        <ImageView
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:src="@drawable/generate"
+             />
+
+        <Button
+            android:id="@+id/btnGenerateQR"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Generate QR"
+            android:textAllCaps="false"
+            android:background="@android:color/transparent"
+            android:textColor="@color/darkGray"
+              android:textColorHint="@color/darkGray"
+        android:textSize="17dp"/>
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Scan Attendance -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="0dp"
+        android:layout_height="160dp"
+        android:layout_columnWeight="1"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp">
+
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:orientation="vertical"
+          android:gravity="center"
+          android:padding="12dp">
+
+        <ImageView
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:src="@drawable/scan"
+             />
+
+        <Button
+            android:id="@+id/btnScanAttendance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Scan Attendance"
+            android:textAllCaps="false"
+            android:background="@android:color/transparent"
+            android:textColor="@color/darkGray"
+            android:textColorHint="@color/darkGray"
+            android:textSize="17dp"/>
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- View Records -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="0dp"
+        android:layout_height="160dp"
+        android:layout_columnWeight="1"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="6dp">
+
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          android:orientation="vertical"
+          android:gravity="center"
+          android:padding="12dp">
+
+        <ImageView
+            android:layout_width="55dp"
+            android:layout_height="55dp"
+            android:src="@drawable/view"
+             />
+
+        <Button
+            android:id="@+id/btnViewRecords"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="View Records"
+            android:textAllCaps="false"
+            android:background="@android:color/transparent"
+            android:textColor="@color/darkGray"
+            android:textColorHint="@color/darkGray"
+            android:textSize="17dp"/>
+      </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+  </GridLayout>
+
+</LinearLayout>

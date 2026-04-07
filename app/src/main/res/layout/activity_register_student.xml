@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/lightGray">
+
+    <!-- Toolbar/Header -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarRegister"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/purple_500"
+        app:titleTextColor="@android:color/white"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal">
+
+            <!-- Card Container -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp"
+                android:padding="24dp"
+                android:background="@color/white">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- Student ID -->
+                    <EditText
+                        android:id="@+id/edtStudentId"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:hint="Student ID (UG20ICT1041)"
+                        android:inputType="text"
+                        android:padding="12dp"
+                        android:background="@drawable/edit_text_bg"
+                        android:layout_marginBottom="16dp"/>
+
+                    <!-- Student Name -->
+                    <EditText
+                        android:id="@+id/edtStudentName"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:hint="Student Name"
+                        android:inputType="textPersonName"
+                        android:padding="12dp"
+                        android:background="@drawable/edit_text_bg"
+                        android:layout_marginBottom="16dp"/>
+
+                    <!-- Department -->
+                    <EditText
+                        android:id="@+id/edtDepartment"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:hint="Department (ICT)"
+                        android:inputType="text"
+                        android:padding="12dp"
+                        android:background="@drawable/edit_text_bg"
+                        android:layout_marginBottom="24dp"/>
+
+                    <!-- Register Button -->
+                    <Button
+                        android:id="@+id/btnRegisterStudent"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:text="Register Student"
+                        android:textAllCaps="false"
+                        android:textSize="16sp"
+                        android:backgroundTint="@color/purple_500"
+                        android:textColor="@android:color/white"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
